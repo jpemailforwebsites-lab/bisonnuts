@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B74pBk57.js";var t=e();function n({className:e}){return(0,t.jsx)(`a`,{href:`/master`,className:e,children:`Master`})}export{n as default};

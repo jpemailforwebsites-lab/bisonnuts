@@ -1,0 +1,1 @@
+import{ec as e,tc as t}from"./local-B4HF_JO8.js";import{t as n}from"./jsx-runtime-B74pBk57.js";import{t as r}from"./field-app-BmjZ5sNZ.js";import{r as i}from"./index-DE9ynISw.js";var a=n();function o(n){return t(n.error)?(0,a.jsx)(r,{seed:e()}):(0,a.jsx)(i,{...n})}export{o as errorComponent};
